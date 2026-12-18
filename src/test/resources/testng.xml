@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HRMS Test Suite" verbose="1" parallel="false" thread-count="1">
+    <listeners>
+        <listener class-name="utilities.TestListener"/>
+    </listeners>
+    <test name="HRMS Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="employee"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="tests.LoginTest"/>
+         
+        </classes>
+    </test>
+</suite>
